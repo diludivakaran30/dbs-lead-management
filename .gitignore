@@ -1,0 +1,27 @@
+# Maven
+/target/
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# Test reports
+/test-output/
+/reports/
+/allure-results/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+*.env
+config.properties
+
+# Temporary files
+*.tmp
+*.bak
